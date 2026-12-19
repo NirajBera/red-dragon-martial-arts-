@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Red Dragon Martial Arts – Fresno kung fu demo</title>
+<meta name="claude:search" content="Demo website and member app for a family kung fu and kickboxing school in Fresno: a live red ink dragon follows your cursor in the hero, a class finder by age, a weekly timetable showing what is on now, free first class booking, a parking guide, plus a member app for check-in, attendance, rank and billing and a gym admin. Also called a martial arts school website, dojo or kwoon membership app.">
+<meta name="description" content="Red Dragon Martial Arts, 145 E Olive Ave, Tower District, Fresno. Southern Shaolin kung fu for kids 5+ and adults, kickboxing 16+, escrima. First class free.">
+<meta property="og:title" content="Red Dragon Martial Arts · Fresno">
+<meta property="og:description" content="Kung fu for the whole family. First class free.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="demo" id="demo">
+  <span class="dlab">Demo for Red Dragon Martial Arts</span>
+  <nav class="dtabs" aria-label="Demo views">
+    <button data-view="site" class="on">Website</button>
+    <button data-view="trial">Free class</button>
+    <button data-view="member">Member app</button>
+    <button data-view="admin">School admin</button>
+    <button data-view="research">Research</button>
+  </nav>
+  <button class="dtour" id="tourBtn">Guided tour</button>
+</div>
+
+<!-- ================= WEBSITE ================= -->
+<div class="view on" id="v-site">
+<div class="topbar"><div class="tbin"><span><a href="tel:+15594410402">(559) 441-0402</a><a href="#visit">145 E Olive Ave, Fresno</a></span><span class="tbr">Kung fu for kids 5+ and adults · First class free</span></div></div>
+<header class="nav" id="nav">
+  <a class="wm" href="#top" aria-label="Red Dragon Martial Arts home"><span class="seal" aria-hidden="true">紅龍</span><span>RED DRAGON<small>martial arts · fresno</small></span></a>
+  <nav class="links" aria-label="Main">
+    <a href="#programs">Programs</a><a href="#schedule">Schedule</a><a href="#why">First class</a><a href="#plans">Pricing</a><a href="#faq">FAQ</a><a href="#visit">Visit</a>
+  </nav>
+  <div class="nr">
+    <a class="btn ol" href="#" data-goto="member">Member login</a>
+    <a class="btn rd" href="#" data-trial="">Free class</a>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </div>
+</header>
+<div class="mnav" id="mnav" aria-hidden="true">
+  <nav aria-label="Mobile"><a href="#programs">Programs</a><a href="#schedule">Schedule</a><a href="#why">First class</a><a href="#plans">Pricing</a><a href="#faq">FAQ</a><a href="#visit">Visit</a></nav>
+  <div class="lact"><a class="btn rd big" href="#" data-trial="">Book a free class</a><a class="btn ol big" href="#" data-goto="member">Member login</a></div>
+  <p>(559) 441-0402 · 145 E Olive Ave</p>
+</div>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="hcard">
+        <img class="hbg" src="img/hero2.jpg" alt="A martial artist in a white uniform and red belt holding a stance in front of a red brush circle">
+    <div class="hin">
+      <p class="kick">Tower District · Fresno</p>
+      <h1 class="ht">Kung fu for the <em>whole family</em></h1>
+      <p class="hl">Southern Shaolin kung fu for kids from 5, plus kickboxing and escrima for teens and adults. Your first class is free, and someone meets you at the door.</p>
+      <div class="hcta"><a class="btn rd big" href="#" data-trial="">Book a free class <i>→</i></a><a class="btn ol big" href="#schedule">See the schedule</a></div>
+      <div class="now" id="nowPill" aria-live="polite"></div>
+    </div>
+          </div>
+</section>
+
+<section class="which">
+  <div class="wrap wgrid">
+    <p class="big"><b>The Red Dragon on Olive Ave, Fresno.</b> Not the school in Ajax or New York. Same family kwoon, now with a home on the web.</p>
+    <dl><div><dt>Address</dt><dd>145 E Olive Ave, Fresno, CA 93728</dd></div><div><dt>Call or text</dt><dd><a href="tel:+15594410402">(559) 441-0402</a></dd></div><div><dt>Open</dt><dd id="openTxt">Mon–Fri evenings · Sat mornings</dd></div></dl>
+  </div>
+</section>
+
+<section class="programs" id="programs">
+  <div class="wrap pgrid2">
+    <div class="pintro">
+      <p class="eb">Programs</p>
+      <h2 class="h2 rv">Four ways <em>in</em></h2>
+      <p class="mut">Every class says the ages and the pace up front, so you know what you are walking into. Beginners start with the basics, beside a senior student.</p>
+      <a class="btn rd" href="#" data-trial="">Get started</a>
+      <span class="kick-art" aria-hidden="true"></span>
+    </div>
+    <div class="plist" id="plist"></div>
+  </div>
+</section>
+
+<section class="welcome">
+  <div class="wrap">
+    <div class="whead"><div><p class="eb lt">Welcome to</p><h2 class="h2 rv">Red Dragon <em>Martial Arts</em></h2></div><p>A family school in the Tower District. Kids train beside senior students, parents watch from the bench, and nobody is pushed harder than they're ready for.</p></div>
+    <div class="vidcard"><img src="img/class.jpg" alt="An instructor teaching a young student a stance" loading="lazy"><button class="play" id="playBtn" aria-label="Play class video"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></button><span class="vcap">See a kids class · 1 min</span></div>
+  </div>
+</section>
+
+<section class="finder2" id="finder">
+  <div class="wrap">
+    <div class="whead"><div><p class="eb">Class finder</p><h2 class="h2 rv">Who's <em>training?</em></h2></div><p class="mut">Not sure which class fits? Set the age and what matters most. We'll show the right class and the next time it meets.</p></div>
+    <div class="fbox">
+      <div class="fctl">
+        <label class="fl">Age <output id="ageOut">8</output><input type="range" id="age" min="5" max="65" value="8"></label>
+        <fieldset class="fl"><legend>Most important</legend><div class="seg" id="goal"><button type="button" class="on" data-g="conf">Confidence &amp; focus</button><button type="button" data-g="fit">Fitness</button><button type="button" data-g="def">Self-defense</button><button type="button" data-g="trad">Tradition &amp; weapons</button><button type="button" data-g="spar">Sparring</button></div></fieldset>
+      </div>
+      <div class="fres" id="fres" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="whyhead"><div><p class="eb">Why families choose us</p><h2 class="h2 rv">Your first class, <em>made easy</em></h2></div><p class="mut">A visitor once waited by the door before anyone said hello. Not anymore. Here's exactly how your first visit goes.</p></div>
+    <ol class="steps1" id="steps1"></ol>
+  </div>
+</section>
+
+<section class="qbar"><form class="wrap qform" id="qForm" novalidate>
+  <p>Try a class free this week</p>
+  <label><span class="sr">Your name</span><input id="qName" placeholder="Your name" autocomplete="name"></label>
+  <label><span class="sr">Mobile</span><input id="qPhone" type="tel" placeholder="Mobile number" autocomplete="tel"></label>
+  <div class="dd" data-for="qProg"></div>
+  <button class="btn ink" type="submit">Free class pass</button>
+</form></section>
+
+<section class="sched" id="schedule">
+  <div class="wrap">
+    <div class="shead"><div><p class="eb">Schedule</p><h2 class="h2 rv">This week <em>on the mat</em></h2></div><div class="seg" id="sFilter"></div></div>
+    <div class="week" id="week"></div>
+    <p class="note">Sample timetable for the demo. The school confirms real times before launch, and this one table feeds Google, Yelp and Facebook.</p>
+  </div>
+</section>
+
+<section class="plans" id="plans">
+  <div class="wrap">
+    <div class="ctitle"><p class="eb c">Pricing</p><h2 class="h2 rv">Clear prices. <em>No contracts.</em></h2><p class="mut">Sample prices for the demo. Payment plans are possible, just ask Sifu.</p></div>
+    <div class="pgrid" id="pgrid"></div>
+  </div>
+</section>
+
+<section class="faq" id="faq"><div class="wrap">
+  <div class="ctitle"><h2 class="h2 rv">Frequently asked <em>questions</em></h2><p class="mut">Most common questions from parents and new students.</p></div>
+  <div class="qa" id="qa"></div>
+</div></section>
+
+<section class="stats"><div class="wrap sgrid">
+  <div><b>4.6★</b><span>Google rating</span></div><div><b>94%</b><span>Recommend on Facebook</span></div><div><b>5+</b><span>Kids start at age 5</span></div><div><b>$0</b><span>Your first class</span></div>
+</div></section>
+
+<section class="gallery" aria-label="Photos from class"><div class="gtrack">
+  <img src="img/g1.jpg" alt="A young student kneeling on the mat in headgear" loading="lazy"><img src="img/g2.jpg" alt="A boy in a yellow belt ready to spar" loading="lazy"><img src="img/g3.jpg" alt="Students practising a Shaolin stance in a line" loading="lazy"><img src="img/g4.jpg" alt="Kickboxing knee strike on a pad" loading="lazy"><img src="img/g5.jpg" alt="Two students practising a side kick" loading="lazy"><img src="img/g6.jpg" alt="Teen students kneeling in uniforms" loading="lazy"><img src="img/kids.jpg" alt="Kids class in fighting stance" loading="lazy"><img src="img/escrima.jpg" alt="Escrima stick stance" loading="lazy">
+</div><p class="gnote">Sample photos for the demo. Swap in Red Dragon's own class photos before launch.</p></section>
+
+<section class="rev" id="reviews">
+  <div class="wrap">
+    <div class="ctitle"><p class="eb c">Reviews</p><h2 class="h2 rv">What families <em>say</em></h2></div>
+    <div class="rcard"><button class="rb" id="rPrev" aria-label="Previous review">←</button><div class="rtrack" id="rtrack" tabindex="0" aria-label="Reviews"></div><button class="rb" id="rNext" aria-label="Next review">→</button></div>
+  </div>
+</section>
+
+<section class="visit" id="visit">
+  <div class="wrap">
+    <div class="ctitle"><h2 class="h2 rv">Come <em>say hello</em></h2><p class="addr">145 E Olive Ave, Fresno, CA 93728</p><p class="mut">Street parking on Olive and the side streets. Text us when you park and we walk you in.</p></div>
+    <div class="vgrid">
+      <div class="hours"><h3>Class hours</h3><table id="hours"><tbody></tbody></table><p class="note">One set of hours, kept the same everywhere.</p></div>
+      <div class="mapwrap" id="here">
+        <svg class="map" viewBox="0 0 600 420" role="img" aria-label="Map of 145 E Olive Ave with nearby street parking">
+          <rect width="600" height="420" fill="#eceef1"/>
+          <g fill="#ffffff"><rect x="0" y="190" width="600" height="44"/><rect x="250" y="0" width="40" height="420"/><rect x="470" y="0" width="34" height="420"/><rect x="60" y="0" width="30" height="420"/></g>
+          <g fill="#dfe2e7"><rect x="300" y="100" width="160" height="80" rx="6"/><rect x="100" y="100" width="140" height="80" rx="6"/><rect x="100" y="244" width="140" height="110" rx="6"/><rect x="300" y="244" width="160" height="110" rx="6"/></g>
+          <g fill="#e0241b" opacity=".75"><rect x="110" y="226" width="120" height="6" rx="3"/><rect x="310" y="226" width="140" height="6" rx="3"/><rect x="310" y="192" width="140" height="6" rx="3"/><rect x="256" y="50" width="6" height="120" rx="3"/></g>
+          <text x="300" y="217" font-family="Inter,sans-serif" font-size="12" font-weight="600" fill="#15151a">E OLIVE AVE</text>
+          <text x="232" y="40" font-family="Inter,sans-serif" font-size="11" fill="#7a7f88" transform="rotate(90 270 40)">N VAN NESS</text>
+          <path d="M380 112c-16 0-28 12-28 27 0 20 28 47 28 47s28-27 28-47c0-15-12-27-28-27z" fill="#e0241b"/><circle cx="380" cy="139" r="9" fill="#fff"/>
+          <text x="110" y="268" font-family="Inter,sans-serif" font-size="11" fill="#e0241b" font-weight="600">street parking</text>
+        </svg>
+        <div class="maptips"><a class="btn rd" href="sms:+15594410402?&amp;body=Hi%20Red%20Dragon%2C%20I%27m%20parked%20outside%20for%20class">Text "I'm outside"</a><a class="btn ol" href="https://www.google.com/maps/dir/?api=1&amp;destination=145+E+Olive+Ave+Fresno+CA+93728">Directions</a></div>
+      </div>
+      <form class="cform" id="cform" novalidate><h3>Ask a question</h3>
+        <label>Name<input id="cName" autocomplete="name" required></label>
+        <label>Mobile<input id="cPhone" type="tel" autocomplete="tel" placeholder="(559) 555-0123" required></label>
+        <label>Message<textarea id="cMsg" rows="3" required></textarea></label>
+        <button class="btn rd" type="submit">Send</button><p class="fmsg" id="cOut" role="status"></p></form>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot"><div class="fcard">
+  <div class="fgrid">
+    <div><a class="wm" href="#top"><span class="seal" aria-hidden="true">紅龍</span><span>RED DRAGON<small>martial arts · fresno</small></span></a><p>Southern Shaolin kung fu, kickboxing and escrima in the Tower District.</p></div>
+    <div><h4>Programs</h4><a href="#programs">Kids kung fu</a><a href="#programs">Teens &amp; adults</a><a href="#programs">Kickboxing</a><a href="#programs">Escrima</a></div>
+    <div><h4>Quick links</h4><a href="#schedule">Schedule</a><a href="#plans">Pricing</a><a href="#faq">FAQ</a><a href="#" data-goto="member">Member login</a></div>
+    <div><h4>Contact</h4><a href="tel:+15594410402">(559) 441-0402</a><span>145 E Olive Ave, Fresno, CA 93728</span><span class="soc"><a href="https://www.facebook.com/p/Red-Dragon-Martial-Arts-Fresno-California-100057380983079/">Facebook</a><a href="https://www.instagram.com/reddragon_martialarts/">Instagram</a><a href="https://m.yelp.com/biz/red-dragon-martial-arts-fresno">Yelp</a></span></div>
+  </div>
+  <div class="fbot"><span>© Red Dragon Martial Arts, Fresno</span><span><button class="lnk" data-modal="privacy">Privacy</button> · <button class="lnk" data-modal="terms">Terms</button></span><button class="top" id="toTop" aria-label="Back to top">↑</button></div>
+</div></footer>
+<div class="mbar"><a class="btn ol" href="tel:+15594410402">Call</a><a class="btn rd" href="#" data-trial="">Free class</a></div>
+</div>
+
+<!-- ================= TRIAL BOOKING ================= -->
+<div class="view" id="v-trial">
+  <div class="apphd"><a class="wm" href="#" data-goto="site"><span class="seal" aria-hidden="true">紅龍</span><span>RED DRAGON<small>free first class</small></span></a><a class="btn ghost" href="#" data-goto="site">← Back to site</a></div>
+  <div class="ahero"><h1 class="aht">Your first class, <em>free.</em></h1><p class="asub">Three quick steps. We text you the details and meet you at the door.</p></div>
+  <div class="bk"><ol class="steps" id="tSteps"><li class="on">Who</li><li>Class</li><li>Details</li></ol>
+    <div class="bkg"><div class="bpanel" id="tPanel"></div><aside class="bsum" id="tSum" aria-live="polite"></aside></div></div>
+</div>
+
+<!-- ================= MEMBER APP ================= -->
+<div class="view" id="v-member">
+  <div class="apphd"><a class="wm" href="#" data-goto="site"><span class="seal" aria-hidden="true">紅龍</span><span>RED DRAGON<small>member app</small></span></a><a class="btn ghost" href="#" data-goto="site">← Back to site</a></div>
+  <div class="mstage"><div class="mside"><p class="eb">For members and parents</p><h2 class="h2">The school<br><em>in your pocket.</em></h2><p>Check in at the door, see attendance and rank, and pay without paper or cash at the desk.</p><ul class="mfeat"><li><b>Check in</b>Scan the code or tap. Sifu sees it on the roster.</li><li><b>Family</b>One account for parents and kids.</li><li><b>Billing</b>Autopay, receipts and pause, no contracts.</li></ul></div><div class="phone" aria-label="Member app preview"><span class="notch" aria-hidden="true"></span><div class="pscr"><div class="mem" id="memWrap"></div></div></div></div>
+</div>
+
+<!-- ================= ADMIN ================= -->
+<div class="view" id="v-admin">
+  <div class="adm"><aside class="aside"><a class="wm" href="#" data-goto="site"><span class="seal" aria-hidden="true">紅龍</span><span>RED DRAGON<small>school admin</small></span></a><nav id="anav"></nav></aside><div class="amain" id="amain"></div></div>
+</div>
+
+<!-- ================= RESEARCH ================= -->
+<div class="view" id="v-research">
+  <div class="apphd"><a class="wm" href="#" data-goto="site"><span class="seal" aria-hidden="true">紅龍</span><span>RED DRAGON<small>research</small></span></a><a class="btn ghost" href="#" data-goto="site">← Back to site</a></div>
+  <div class="ahero"><h1 class="aht">What we <em>found.</em></h1><p class="asub">From Google, Yelp, Facebook, Instagram and directory listings, December 2026.</p></div>
+  <div class="rs" id="rsWrap"></div>
+</div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle" hidden><div class="mbox"><button class="mx" id="mClose" aria-label="Close">×</button><div id="mBody"></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="tour" id="tour" hidden><div class="tbox"><small id="tStep"></small><h4 id="tTitle"></h4><p id="tText"></p><div class="tbtn"><button class="btn ghost" id="tSkip">Close</button><button class="btn rd" id="tNext">Next →</button></div></div></div>
+
+<script src="script.js"></script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
